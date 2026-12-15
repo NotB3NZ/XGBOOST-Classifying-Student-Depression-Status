@@ -1,0 +1,14 @@
+# Python and Jupyter files
+/.venv/
+/venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Local configuration and macOS files
+/.env
+.DS_Store
+
+# Local dataset and reference material
+/Student Depression Dataset.csv
+/XGBoost Regression Trees.pdf

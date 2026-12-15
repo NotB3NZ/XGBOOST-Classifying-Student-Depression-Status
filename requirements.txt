@@ -1,0 +1,5 @@
+jupyterlab>=4,<5
+# The notebook uses pandas 2.x object dtype inference for CSV text columns.
+pandas>=2.2,<3
+scikit-learn>=1.6,<2
+xgboost>=2.1,<4
