@@ -2,7 +2,7 @@
 
 ## Study design
 
-This study asks how effectively XGBoost classifies recorded student depression labels compared with Logistic Regression. The supplied `Student Depression Dataset.csv` contains 27,901 records and 18 columns. The models used 16 candidate predictors after separating the identifier and target. The stratified split assigned 19,530 records to training and 8,371 to testing. Model selection used shared five-fold cross-validation on the training partition. Experiment A, which included every candidate predictor, was evaluated once on the internal holdout at the frozen Class 1 threshold of 0.5.
+This study asks how effectively XGBoost classifies recorded student depression labels compared with Logistic Regression. The supplied `Student Depression Dataset.csv` contains 27,901 records and 18 columns. After separating the identifier and target, 16 predictors remained. The stratified split assigned 19,530 records to training and 8,371 to testing. Model selection used shared five-fold cross-validation on the training partition. Experiment A included every candidate predictor and used the internal holdout and the frozen Class 1 threshold of 0.5.
 
 ## Holdout performance
 
@@ -24,4 +24,4 @@ Experiments B, C, and D were supplementary cross-validation comparisons. Excludi
 
 Observed ages range from 18 to 59, and 31 records have a `Profession` value other than `Student`. Both age and profession were retained as recorded. The sampling frame, enrollment criteria, and label assignment process remain unverified. These findings describe recorded labels from this file. The holdout came from the same source as the training data, so performance in a separately collected student population requires external validation. The bootstrap reflects sampling uncertainty for the fitted models on this holdout and leaves training and model-selection variation outside its scope.
 
-The [README](README.md) documents the exact input checksum, package versions, archived pipelines, and a separate training-only rebuild recipe. The [notebook](ds171_depression.ipynb) contains the analysis and the artifact checks. The published results are aggregate tables and figures.
+The [README](README.md) documents the exact input checksum, package versions, archived pipelines, and a separate training-only rebuild recipe. A fresh [notebook](ds171_depression.ipynb) run reproduced the evaluation exports with the frozen artifacts. In an isolated rebuild, all eight pipelines reproduced the archived probabilities on all 19,530 training records. The published results are aggregate tables and figures.
