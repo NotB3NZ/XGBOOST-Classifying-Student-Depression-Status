@@ -1,0 +1,110 @@
+Booster feature,Encoded feature,Original predictor,Category level,Used in a split,Average gain,Normalized gain
+f106,categorical__Have you ever had suicidal thoughts ?_Yes,Have you ever had suicidal thoughts ?,Yes,True,466.124267578125,0.3164356615697157
+f105,categorical__Have you ever had suicidal thoughts ?_No,Have you ever had suicidal thoughts ?,No,True,292.0250549316406,0.19824572089402814
+f1,numeric__Academic Pressure,Academic Pressure,,True,128.02000427246094,0.08690835805780975
+f7,numeric__Financial Stress,Financial Stress,,True,71.7879638671875,0.04873436853456455
+f76,categorical__Dietary Habits_Unhealthy,Dietary Habits,Unhealthy,True,33.03136444091797,0.022423852149385026
+f0,numeric__Age,Age,,True,30.18294334411621,0.020490157474188718
+f73,categorical__Dietary Habits_Healthy,Dietary Habits,Healthy,True,26.873472213745117,0.01824347185958632
+f6,numeric__Work/Study Hours,Work/Study Hours,,True,25.196815490722656,0.017105247535563115
+f4,numeric__Study Satisfaction,Study Satisfaction,,True,21.77267837524414,0.0147807191451586
+f70,categorical__Sleep Duration_Less than 5 hours,Sleep Duration,Less than 5 hours,True,16.955718994140625,0.011510651837928204
+f108,categorical__Family History of Mental Illness_Yes,Family History of Mental Illness,Yes,True,15.388487815856934,0.010446712735787884
+f71,categorical__Sleep Duration_More than 8 hours,Sleep Duration,More than 8 hours,True,15.356772422790527,0.010425182251140397
+f95,categorical__Degree_MA,Degree,MA,True,8.75940990447998,0.005946460763534212
+f107,categorical__Family History of Mental Illness_No,Family History of Mental Illness,No,True,8.504715919494629,0.005773557816310683
+f16,categorical__City_Chennai,City,Chennai,True,8.409616470336914,0.005708998085778967
+f85,categorical__Degree_BE,Degree,BE,True,7.684692859649658,0.005216872491187646
+f100,categorical__Degree_ME,Degree,ME,True,7.584632396697998,0.005148944899784623
+f8,categorical__Gender_Female,Gender,Female,True,7.129186630249023,0.004839758503709991
+f36,categorical__City_Meerut,City,Meerut,True,6.804718971252441,0.0046194886197453
+f3,numeric__CGPA,CGPA,,True,6.7651472091674805,0.004592624717593423
+f25,categorical__City_Jaipur,City,Jaipur,True,6.715604305267334,0.00455899175174682
+f50,categorical__City_Thane,City,Thane,True,6.434659004211426,0.0043682676929750275
+f23,categorical__City_Hyderabad,City,Hyderabad,True,6.409980773925781,0.0043515144950190794
+f97,categorical__Degree_MBBS,Degree,MBBS,True,6.40500020980835,0.0043481333621085815
+f39,categorical__City_Nagpur,City,Nagpur,True,6.387621879577637,0.0043363358141025425
+f13,categorical__City_Bangalore,City,Bangalore,True,6.286211967468262,0.004267492128287196
+f77,categorical__Degree_B.Arch,Degree,B.Arch,True,6.270847797393799,0.004257061924025911
+f88,categorical__Degree_Class 12,Degree,Class 12,True,6.263514518737793,0.004252083614496898
+f11,categorical__City_Agra,City,Agra,True,5.959344863891602,0.004045593344293245
+f54,categorical__City_Visakhapatnam,City,Visakhapatnam,True,5.9360456466674805,0.00402977631066254
+f38,categorical__City_Mumbai,City,Mumbai,True,5.741886615753174,0.0038979684523926285
+f12,categorical__City_Ahmedabad,City,Ahmedabad,True,5.728058815002441,0.0038885812361866435
+f102,categorical__Degree_MSc,Degree,MSc,True,5.711834907531738,0.003877567385909309
+f104,categorical__Degree_PhD,Degree,PhD,True,5.701655864715576,0.0038706571854075964
+f27,categorical__City_Kanpur,City,Kanpur,True,5.677280426025391,0.0038541095422049434
+f53,categorical__City_Vasai-Virar,City,Vasai-Virar,True,5.666927337646484,0.00384708118818362
+f43,categorical__City_Patna,City,Patna,True,5.593442440032959,0.0037971948299544353
+f52,categorical__City_Varanasi,City,Varanasi,True,5.558930397033691,0.003773765796286358
+f51,categorical__City_Vadodara,City,Vadodara,True,5.525579929351807,0.003751125315971079
+f33,categorical__City_Ludhiana,City,Ludhiana,True,5.501608371734619,0.0037348518536755764
+f90,categorical__Degree_LLM,Degree,LLM,True,5.497086048126221,0.003731781804415341
+f99,categorical__Degree_MD,Degree,MD,True,5.477438449859619,0.0037184437287385453
+f44,categorical__City_Pune,City,Pune,True,5.461997985839844,0.0037079617311535943
+f32,categorical__City_Lucknow,City,Lucknow,True,5.460171699523926,0.0037067219284683665
+f19,categorical__City_Faridabad,City,Faridabad,True,5.4427690505981445,0.0036949078713404094
+f24,categorical__City_Indore,City,Indore,True,5.427666664123535,0.003684655382920948
+f45,categorical__City_Rajkot,City,Rajkot,True,5.411230087280273,0.0036734971587538976
+f66,categorical__Profession_Student,Profession,Student,True,5.40079402923584,0.003666412479493089
+f29,categorical__City_Kolkata,City,Kolkata,True,5.366005897521973,0.0036427960187349995
+f98,categorical__Degree_MCA,Degree,MCA,True,5.194167137145996,0.0035261406210115196
+f80,categorical__Degree_B.Pharm,Degree,B.Pharm,True,5.174558162689209,0.003512828765704829
+f82,categorical__Degree_BA,Degree,BA,True,5.173914909362793,0.0035123920832446794
+f15,categorical__City_Bhopal,City,Bhopal,True,5.128474235534668,0.0034815439796698827
+f81,categorical__Degree_B.Tech,Degree,B.Tech,True,5.123459815979004,0.003478139863472009
+f49,categorical__City_Surat,City,Surat,True,5.092559814453125,0.0034571629199711905
+f78,categorical__Degree_B.Com,Degree,B.Com,True,4.978768825531006,0.0033799141488498547
+f87,categorical__Degree_BSc,Degree,BSc,True,4.974297523498535,0.0033768787363748203
+f26,categorical__City_Kalyan,City,Kalyan,True,4.936678409576416,0.003351340419600491
+f83,categorical__Degree_BBA,Degree,BBA,True,4.861536026000977,0.003300328851414687
+f93,categorical__Degree_M.Pharm,Degree,M.Pharm,True,4.84892463684082,0.003291767415012884
+f91,categorical__Degree_M.Com,Degree,M.Com,True,4.836663722991943,0.0032834439041916665
+f42,categorical__City_Nashik,City,Nashik,True,4.78758430480957,0.003250125582786328
+f96,categorical__Degree_MBA,Degree,MBA,True,4.759518623352051,0.0032310727612596592
+f89,categorical__Degree_LLB,Degree,LLB,True,4.42690896987915,0.0030052755585351074
+f86,categorical__Degree_BHM,Degree,BHM,True,4.070615291595459,0.0027634000896036154
+f69,categorical__Sleep Duration_7-8 hours,Sleep Duration,7-8 hours,True,4.032233238220215,0.0027373438395926373
+f48,categorical__City_Srinagar,City,Srinagar,True,3.8741631507873535,0.002630035518249302
+f84,categorical__Degree_BCA,Degree,BCA,True,3.8134303092956543,0.0025888060903624275
+f79,categorical__Degree_B.Ed,Degree,B.Ed,True,3.769003391265869,0.0025586461905758276
+f74,categorical__Dietary Habits_Moderate,Dietary Habits,Moderate,True,3.439249038696289,0.0023347873529894338
+f68,categorical__Sleep Duration_5-6 hours,Sleep Duration,5-6 hours,True,2.9703736305236816,0.0020164840371166936
+f2,numeric__Work Pressure,Work Pressure,,False,0.0,0.0
+f5,numeric__Job Satisfaction,Job Satisfaction,,False,0.0,0.0
+f9,categorical__Gender_Male,Gender,Male,False,0.0,0.0
+f10,categorical__City_3.0,City,3.0,False,0.0,0.0
+f14,categorical__City_Bhavna,City,Bhavna,False,0.0,0.0
+f17,categorical__City_City,City,City,False,0.0,0.0
+f18,categorical__City_Delhi,City,Delhi,False,0.0,0.0
+f20,categorical__City_Gaurav,City,Gaurav,False,0.0,0.0
+f21,categorical__City_Ghaziabad,City,Ghaziabad,False,0.0,0.0
+f22,categorical__City_Harsha,City,Harsha,False,0.0,0.0
+f28,categorical__City_Khaziabad,City,Khaziabad,False,0.0,0.0
+f30,categorical__City_Less Delhi,City,Less Delhi,False,0.0,0.0
+f31,categorical__City_Less than 5 Kalyan,City,Less than 5 Kalyan,False,0.0,0.0
+f34,categorical__City_M.Com,City,M.Com,False,0.0,0.0
+f35,categorical__City_M.Tech,City,M.Tech,False,0.0,0.0
+f37,categorical__City_Mira,City,Mira,False,0.0,0.0
+f40,categorical__City_Nalyan,City,Nalyan,False,0.0,0.0
+f41,categorical__City_Nandini,City,Nandini,False,0.0,0.0
+f46,categorical__City_Reyansh,City,Reyansh,False,0.0,0.0
+f47,categorical__City_Saanvi,City,Saanvi,False,0.0,0.0
+f55,categorical__Profession_Architect,Profession,Architect,False,0.0,0.0
+f56,categorical__Profession_Chef,Profession,Chef,False,0.0,0.0
+f57,categorical__Profession_Civil Engineer,Profession,Civil Engineer,False,0.0,0.0
+f58,categorical__Profession_Content Writer,Profession,Content Writer,False,0.0,0.0
+f59,categorical__Profession_Digital Marketer,Profession,Digital Marketer,False,0.0,0.0
+f60,categorical__Profession_Doctor,Profession,Doctor,False,0.0,0.0
+f61,categorical__Profession_Educational Consultant,Profession,Educational Consultant,False,0.0,0.0
+f62,categorical__Profession_Entrepreneur,Profession,Entrepreneur,False,0.0,0.0
+f63,categorical__Profession_Lawyer,Profession,Lawyer,False,0.0,0.0
+f64,categorical__Profession_Manager,Profession,Manager,False,0.0,0.0
+f65,categorical__Profession_Pharmacist,Profession,Pharmacist,False,0.0,0.0
+f67,categorical__Profession_Teacher,Profession,Teacher,False,0.0,0.0
+f72,categorical__Sleep Duration_Others,Sleep Duration,Others,False,0.0,0.0
+f75,categorical__Dietary Habits_Others,Dietary Habits,Others,False,0.0,0.0
+f92,categorical__Degree_M.Ed,Degree,M.Ed,False,0.0,0.0
+f94,categorical__Degree_M.Tech,Degree,M.Tech,False,0.0,0.0
+f101,categorical__Degree_MHM,Degree,MHM,False,0.0,0.0
+f103,categorical__Degree_Others,Degree,Others,False,0.0,0.0
