@@ -2,6 +2,78 @@
 
 DS 171 supervised machine learning capstone by de Castro, Goyena, and Gulleban. The [finished notebook](ds171_depression.ipynb) compares XGBoost and Logistic Regression with a majority-class baseline on recorded depression labels. Experiment A is the primary holdout comparison. Experiments B, C, and D are training-only sensitivity comparisons. The [report](report.md) summarizes the results and their limitations.
 
+## Table of contents
+
+- [Input and provenance](#input-and-provenance)
+- [Run with the saved pipelines](#run-with-the-saved-pipelines)
+- [Rebuild from the original training partition](#rebuild-from-the-original-training-partition)
+- [Artifacts](#artifacts)
+
+<details>
+<summary>Notebook sections and subsections</summary>
+
+- [1. Introduction](ds171_depression.ipynb#1.-Introduction)
+  - [1.1 Background of the Study](ds171_depression.ipynb#1.1-Background-of-the-Study)
+  - [1.2 Statement of the Problem](ds171_depression.ipynb#1.2-Statement-of-the-Problem)
+  - [1.3 Objectives](ds171_depression.ipynb#1.3-Objectives)
+- [2. Dataset Description](ds171_depression.ipynb#2.-Dataset-Description)
+  - [2.1 Library Imports and Configuration](ds171_depression.ipynb#2.1-Library-Imports-and-Configuration)
+  - [2.2 Dataset Loading](ds171_depression.ipynb#2.2-Dataset-Loading)
+  - [2.3 Dataset Overview](ds171_depression.ipynb#2.3-Dataset-Overview)
+  - [2.4 Data Dictionary](ds171_depression.ipynb#2.4-Data-Dictionary)
+  - [2.5 Initial Data Quality Assessment](ds171_depression.ipynb#2.5-Initial-Data-Quality-Assessment)
+- [3. Data Cleaning and Preparation](ds171_depression.ipynb#3.-Data-Cleaning-and-Preparation)
+  - [3.1 Data Cleaning](ds171_depression.ipynb#3.1-Data-Cleaning)
+  - [3.2 Definition of Predictors and Target Variable](ds171_depression.ipynb#3.2-Definition-of-Predictors-and-Target-Variable)
+  - [3.3 Train-Test Split](ds171_depression.ipynb#3.3-Train-Test-Split)
+- [4. Exploratory Data Analysis](ds171_depression.ipynb#4.-Exploratory-Data-Analysis)
+  - [4.1 Distribution of the Target Variable](ds171_depression.ipynb#4.1-Distribution-of-the-Target-Variable)
+  - [4.2 Feature Variability Analysis](ds171_depression.ipynb#4.2-Feature-Variability-Analysis)
+  - [4.3 Academic Factors and Depression Status](ds171_depression.ipynb#4.3-Academic-Factors-and-Depression-Status)
+  - [4.4 Financial Stress and Depression Status](ds171_depression.ipynb#4.4-Financial-Stress-and-Depression-Status)
+  - [4.5 Lifestyle Factors and Depression Status](ds171_depression.ipynb#4.5-Lifestyle-Factors-and-Depression-Status)
+  - [4.6 Demographic Factors and Depression Status](ds171_depression.ipynb#4.6-Demographic-Factors-and-Depression-Status)
+  - [4.7 Mental Health-Related Factors](ds171_depression.ipynb#4.7-Mental-Health-Related-Factors)
+  - [4.8 Correlation Analysis](ds171_depression.ipynb#4.8-Correlation-Analysis)
+  - [4.9 Summary of Exploratory Findings](ds171_depression.ipynb#4.9-Summary-of-Exploratory-Findings)
+- [5. Feature Selection and Data Preprocessing](ds171_depression.ipynb#5.-Feature-Selection-and-Data-Preprocessing)
+  - [5.1 Feature Configuration](ds171_depression.ipynb#5.1-Feature-Configuration)
+  - [5.2 Numerical and Categorical Feature Identification](ds171_depression.ipynb#5.2-Numerical-and-Categorical-Feature-Identification)
+  - [5.3 Preprocessing for Logistic Regression](ds171_depression.ipynb#5.3-Preprocessing-for-Logistic-Regression)
+  - [5.4 Preprocessing for XGBoost](ds171_depression.ipynb#5.4-Preprocessing-for-XGBoost)
+  - [5.5 Prevention of Data Leakage](ds171_depression.ipynb#5.5-Prevention-of-Data-Leakage)
+- [6. Model Development](ds171_depression.ipynb#6.-Model-Development)
+  - [6.1 Experimental Design](ds171_depression.ipynb#6.1-Experimental-Design)
+  - [6.2 Majority-Class Baseline](ds171_depression.ipynb#6.2-Majority-Class-Baseline)
+  - [6.3 Logistic Regression](ds171_depression.ipynb#6.3-Logistic-Regression)
+  - [6.4 Extreme Gradient Boosting](ds171_depression.ipynb#6.4-Extreme-Gradient-Boosting)
+  - [6.5 Hyperparameter Optimization](ds171_depression.ipynb#6.5-Hyperparameter-Optimization)
+  - [6.6 Cross-Validation Performance Comparison](ds171_depression.ipynb#6.6-Cross-Validation-Performance-Comparison)
+  - [6.7 Sensitivity Analysis](ds171_depression.ipynb#6.7-Sensitivity-Analysis)
+  - [6.8 Final Model Preparation](ds171_depression.ipynb#6.8-Final-Model-Preparation)
+- [7. Final Model Evaluation](ds171_depression.ipynb#7.-Final-Model-Evaluation)
+  - [7.1 Evaluation Framework](ds171_depression.ipynb#7.1-Evaluation-Framework)
+  - [7.2 Model Predictions](ds171_depression.ipynb#7.2-Model-Predictions)
+  - [7.3 Evaluation Metrics](ds171_depression.ipynb#7.3-Evaluation-Metrics)
+  - [7.4 Confusion Matrix Analysis](ds171_depression.ipynb#7.4-Confusion-Matrix-Analysis)
+  - [7.5 Receiver Operating Characteristic Analysis](ds171_depression.ipynb#7.5-Receiver-Operating-Characteristic-Analysis)
+  - [7.6 Precision-Recall Analysis](ds171_depression.ipynb#7.6-Precision-Recall-Analysis)
+  - [7.7 Model Performance Comparison](ds171_depression.ipynb#7.7-Model-Performance-Comparison)
+  - [7.8 Paired Bootstrap Confidence Intervals](ds171_depression.ipynb#7.8-Paired-Bootstrap-Confidence-Intervals)
+  - [7.9 Cross-Validation versus Test Performance](ds171_depression.ipynb#7.9-Cross-Validation-versus-Test-Performance)
+  - [7.10 Summary of Evaluation Findings](ds171_depression.ipynb#7.10-Summary-of-Evaluation-Findings)
+- [8. Feature Importance](ds171_depression.ipynb#8.-Feature-Importance)
+  - [8.1 XGBoost Gain](ds171_depression.ipynb#8.1-XGBoost-Gain)
+  - [8.2 Permutation Importance](ds171_depression.ipynb#8.2-Permutation-Importance)
+  - [8.3 Interpretation](ds171_depression.ipynb#8.3-Interpretation)
+- [9. Discussion, Conclusion, and Reproducibility](ds171_depression.ipynb#9.-Discussion,-Conclusion,-and-Reproducibility)
+  - [9.1 Discussion](ds171_depression.ipynb#9.1-Discussion)
+  - [9.2 Conclusion and Limitations](ds171_depression.ipynb#9.2-Conclusion-and-Limitations)
+  - [9.3 Reproducibility](ds171_depression.ipynb#9.3-Reproducibility)
+  - [9.4 Objectives Checklist and Presentation Takeaways](ds171_depression.ipynb#9.4-Objectives-Checklist-and-Presentation-Takeaways)
+
+</details>
+
 ## Input and provenance
 
 Place `Student Depression Dataset.csv` in the project root. The analysis uses this exact local input with 27,901 records and 18 columns.
