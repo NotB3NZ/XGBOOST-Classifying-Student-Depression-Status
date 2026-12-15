@@ -1,0 +1,546 @@
+{
+  "input_sha256": "a3e159e246789be5a61dcc7b4290fbc238f0140f3d95727585af50a61fd35404",
+  "train_test_split_sha256": "5c4d631d626049d36e64e04449d13a4c173dcee3778320c841e1bbaca0139d16",
+  "cv_validation_positions_sha256": "44a69bba1c5f83592ed624d3ac2c64c8e607d146d66bc0907718a97689c4e85e",
+  "random_seed": 42,
+  "cv_folds": 5,
+  "positive_class": 1,
+  "classification_threshold": 0.5,
+  "decision_rule": "Class 1 when its probability is greater than or equal to the threshold",
+  "selection_metric": "positive-class F1",
+  "primary_experiment": "A",
+  "training_observations": 19530,
+  "package_versions": {
+    "scikit-learn": "1.10.0",
+    "xgboost": "3.4.1",
+    "joblib": "1.6.0",
+    "pandas": "2.3.3",
+    "numpy": "2.5.5"
+  },
+  "pipelines": [
+    {
+      "model": "Logistic Regression",
+      "experiment": "A",
+      "feature_order": [
+        "Gender",
+        "Age",
+        "City",
+        "Profession",
+        "Academic Pressure",
+        "Work Pressure",
+        "CGPA",
+        "Study Satisfaction",
+        "Job Satisfaction",
+        "Sleep Duration",
+        "Dietary Habits",
+        "Degree",
+        "Have you ever had suicidal thoughts ?",
+        "Work/Study Hours",
+        "Financial Stress",
+        "Family History of Mental Illness"
+      ],
+      "purpose": "primary final evaluation",
+      "pipeline_path": "outputs/models/logistic_regression_experiment_a.joblib",
+      "pipeline_sha256": "467a49be80e2e98990d8ee515c95b53c2a52c0ae4d5a872e296371dc2ae7ab55",
+      "selected_hyperparameters": {
+        "C": 1.0,
+        "class_weight": null
+      },
+      "estimator_settings": {
+        "solver": "lbfgs",
+        "max_iter": 2000,
+        "random_state": 42,
+        "l1_ratio": 0.0,
+        "alpha": 1.0,
+        "class_weight": null
+      },
+      "preprocessing": {
+        "numerical_predictors": [
+          "Age",
+          "Academic Pressure",
+          "Work Pressure",
+          "CGPA",
+          "Study Satisfaction",
+          "Job Satisfaction",
+          "Work/Study Hours",
+          "Financial Stress"
+        ],
+        "categorical_predictors": [
+          "Gender",
+          "City",
+          "Profession",
+          "Sleep Duration",
+          "Dietary Habits",
+          "Degree",
+          "Have you ever had suicidal thoughts ?",
+          "Family History of Mental Illness"
+        ],
+        "numerical_missing": "median imputation",
+        "numerical_scaling": "StandardScaler",
+        "categorical_missing": "Missing",
+        "categorical_encoding": "OneHotEncoder(handle_unknown='ignore')",
+        "encoder_sparse_output": true
+      }
+    },
+    {
+      "model": "Logistic Regression",
+      "experiment": "B",
+      "feature_order": [
+        "Gender",
+        "Age",
+        "City",
+        "Academic Pressure",
+        "CGPA",
+        "Study Satisfaction",
+        "Sleep Duration",
+        "Dietary Habits",
+        "Degree",
+        "Have you ever had suicidal thoughts ?",
+        "Work/Study Hours",
+        "Financial Stress",
+        "Family History of Mental Illness"
+      ],
+      "purpose": "CV sensitivity analysis",
+      "pipeline_path": "outputs/models/logistic_regression_experiment_b.joblib",
+      "pipeline_sha256": "daf1a2752812f3c1e3f5c1be17b364c60050eae94e9ff55f653c2528b9f8b41e",
+      "selected_hyperparameters": {
+        "C": 100.0,
+        "class_weight": null
+      },
+      "estimator_settings": {
+        "solver": "lbfgs",
+        "max_iter": 2000,
+        "random_state": 42,
+        "l1_ratio": 0.0,
+        "alpha": 0.01,
+        "class_weight": null
+      },
+      "preprocessing": {
+        "numerical_predictors": [
+          "Age",
+          "Academic Pressure",
+          "CGPA",
+          "Study Satisfaction",
+          "Work/Study Hours",
+          "Financial Stress"
+        ],
+        "categorical_predictors": [
+          "Gender",
+          "City",
+          "Sleep Duration",
+          "Dietary Habits",
+          "Degree",
+          "Have you ever had suicidal thoughts ?",
+          "Family History of Mental Illness"
+        ],
+        "numerical_missing": "median imputation",
+        "numerical_scaling": "StandardScaler",
+        "categorical_missing": "Missing",
+        "categorical_encoding": "OneHotEncoder(handle_unknown='ignore')",
+        "encoder_sparse_output": true
+      }
+    },
+    {
+      "model": "Logistic Regression",
+      "experiment": "C",
+      "feature_order": [
+        "Gender",
+        "Age",
+        "City",
+        "Profession",
+        "Academic Pressure",
+        "Work Pressure",
+        "CGPA",
+        "Study Satisfaction",
+        "Job Satisfaction",
+        "Sleep Duration",
+        "Dietary Habits",
+        "Degree",
+        "Work/Study Hours",
+        "Financial Stress",
+        "Family History of Mental Illness"
+      ],
+      "purpose": "CV sensitivity analysis",
+      "pipeline_path": "outputs/models/logistic_regression_experiment_c.joblib",
+      "pipeline_sha256": "89a9088e36e02c9f2a661461bfc91c31f7841fe5691cd6aaec752a61a1632104",
+      "selected_hyperparameters": {
+        "C": 0.01,
+        "class_weight": null
+      },
+      "estimator_settings": {
+        "solver": "lbfgs",
+        "max_iter": 2000,
+        "random_state": 42,
+        "l1_ratio": 0.0,
+        "alpha": 100.0,
+        "class_weight": null
+      },
+      "preprocessing": {
+        "numerical_predictors": [
+          "Age",
+          "Academic Pressure",
+          "Work Pressure",
+          "CGPA",
+          "Study Satisfaction",
+          "Job Satisfaction",
+          "Work/Study Hours",
+          "Financial Stress"
+        ],
+        "categorical_predictors": [
+          "Gender",
+          "City",
+          "Profession",
+          "Sleep Duration",
+          "Dietary Habits",
+          "Degree",
+          "Family History of Mental Illness"
+        ],
+        "numerical_missing": "median imputation",
+        "numerical_scaling": "StandardScaler",
+        "categorical_missing": "Missing",
+        "categorical_encoding": "OneHotEncoder(handle_unknown='ignore')",
+        "encoder_sparse_output": true
+      }
+    },
+    {
+      "model": "Logistic Regression",
+      "experiment": "D",
+      "feature_order": [
+        "Gender",
+        "Age",
+        "City",
+        "Academic Pressure",
+        "CGPA",
+        "Study Satisfaction",
+        "Sleep Duration",
+        "Dietary Habits",
+        "Degree",
+        "Work/Study Hours",
+        "Financial Stress",
+        "Family History of Mental Illness"
+      ],
+      "purpose": "CV sensitivity analysis",
+      "pipeline_path": "outputs/models/logistic_regression_experiment_d.joblib",
+      "pipeline_sha256": "d8448d1f1ca2849e977dc026ede67467315597880d71620b5cb04237638b42c3",
+      "selected_hyperparameters": {
+        "C": 0.01,
+        "class_weight": null
+      },
+      "estimator_settings": {
+        "solver": "lbfgs",
+        "max_iter": 2000,
+        "random_state": 42,
+        "l1_ratio": 0.0,
+        "alpha": 100.0,
+        "class_weight": null
+      },
+      "preprocessing": {
+        "numerical_predictors": [
+          "Age",
+          "Academic Pressure",
+          "CGPA",
+          "Study Satisfaction",
+          "Work/Study Hours",
+          "Financial Stress"
+        ],
+        "categorical_predictors": [
+          "Gender",
+          "City",
+          "Sleep Duration",
+          "Dietary Habits",
+          "Degree",
+          "Family History of Mental Illness"
+        ],
+        "numerical_missing": "median imputation",
+        "numerical_scaling": "StandardScaler",
+        "categorical_missing": "Missing",
+        "categorical_encoding": "OneHotEncoder(handle_unknown='ignore')",
+        "encoder_sparse_output": true
+      }
+    },
+    {
+      "model": "XGBoost",
+      "experiment": "A",
+      "feature_order": [
+        "Gender",
+        "Age",
+        "City",
+        "Profession",
+        "Academic Pressure",
+        "Work Pressure",
+        "CGPA",
+        "Study Satisfaction",
+        "Job Satisfaction",
+        "Sleep Duration",
+        "Dietary Habits",
+        "Degree",
+        "Have you ever had suicidal thoughts ?",
+        "Work/Study Hours",
+        "Financial Stress",
+        "Family History of Mental Illness"
+      ],
+      "purpose": "primary final evaluation",
+      "pipeline_path": "outputs/models/xgboost_experiment_a.joblib",
+      "pipeline_sha256": "0c39079b63b08c6f84055a690d45916af7ff614f0e27f8eb322ffb017d8cfaf1",
+      "selected_hyperparameters": {
+        "learning_rate": 0.05,
+        "max_depth": 3,
+        "n_estimators": 250
+      },
+      "estimator_settings": {
+        "objective": "binary:logistic",
+        "booster": "gbtree",
+        "tree_method": "hist",
+        "eval_metric": "logloss",
+        "random_state": 42,
+        "subsample": 0.8,
+        "colsample_bytree": 0.8,
+        "reg_lambda": 1.0,
+        "reg_alpha": 0,
+        "gamma": 0.1,
+        "scale_pos_weight": 1.0,
+        "missing": "NaN",
+        "n_jobs": 1,
+        "learning_rate": 0.05,
+        "max_depth": 3,
+        "n_estimators": 250
+      },
+      "preprocessing": {
+        "numerical_predictors": [
+          "Age",
+          "Academic Pressure",
+          "Work Pressure",
+          "CGPA",
+          "Study Satisfaction",
+          "Job Satisfaction",
+          "Work/Study Hours",
+          "Financial Stress"
+        ],
+        "categorical_predictors": [
+          "Gender",
+          "City",
+          "Profession",
+          "Sleep Duration",
+          "Dietary Habits",
+          "Degree",
+          "Have you ever had suicidal thoughts ?",
+          "Family History of Mental Illness"
+        ],
+        "numerical_missing": "native NaN",
+        "numerical_scaling": "none",
+        "categorical_missing": "Missing",
+        "categorical_encoding": "OneHotEncoder(handle_unknown='ignore')",
+        "encoder_sparse_output": false
+      }
+    },
+    {
+      "model": "XGBoost",
+      "experiment": "B",
+      "feature_order": [
+        "Gender",
+        "Age",
+        "City",
+        "Academic Pressure",
+        "CGPA",
+        "Study Satisfaction",
+        "Sleep Duration",
+        "Dietary Habits",
+        "Degree",
+        "Have you ever had suicidal thoughts ?",
+        "Work/Study Hours",
+        "Financial Stress",
+        "Family History of Mental Illness"
+      ],
+      "purpose": "CV sensitivity analysis",
+      "pipeline_path": "outputs/models/xgboost_experiment_b.joblib",
+      "pipeline_sha256": "3ffec0392c8696a5cb52df41741043e37a4ef992c82427cfd5bd7dda77bc02e4",
+      "selected_hyperparameters": {
+        "learning_rate": 0.05,
+        "max_depth": 3,
+        "n_estimators": 250
+      },
+      "estimator_settings": {
+        "objective": "binary:logistic",
+        "booster": "gbtree",
+        "tree_method": "hist",
+        "eval_metric": "logloss",
+        "random_state": 42,
+        "subsample": 0.8,
+        "colsample_bytree": 0.8,
+        "reg_lambda": 1.0,
+        "reg_alpha": 0,
+        "gamma": 0.1,
+        "scale_pos_weight": 1.0,
+        "missing": "NaN",
+        "n_jobs": 1,
+        "learning_rate": 0.05,
+        "max_depth": 3,
+        "n_estimators": 250
+      },
+      "preprocessing": {
+        "numerical_predictors": [
+          "Age",
+          "Academic Pressure",
+          "CGPA",
+          "Study Satisfaction",
+          "Work/Study Hours",
+          "Financial Stress"
+        ],
+        "categorical_predictors": [
+          "Gender",
+          "City",
+          "Sleep Duration",
+          "Dietary Habits",
+          "Degree",
+          "Have you ever had suicidal thoughts ?",
+          "Family History of Mental Illness"
+        ],
+        "numerical_missing": "native NaN",
+        "numerical_scaling": "none",
+        "categorical_missing": "Missing",
+        "categorical_encoding": "OneHotEncoder(handle_unknown='ignore')",
+        "encoder_sparse_output": false
+      }
+    },
+    {
+      "model": "XGBoost",
+      "experiment": "C",
+      "feature_order": [
+        "Gender",
+        "Age",
+        "City",
+        "Profession",
+        "Academic Pressure",
+        "Work Pressure",
+        "CGPA",
+        "Study Satisfaction",
+        "Job Satisfaction",
+        "Sleep Duration",
+        "Dietary Habits",
+        "Degree",
+        "Work/Study Hours",
+        "Financial Stress",
+        "Family History of Mental Illness"
+      ],
+      "purpose": "CV sensitivity analysis",
+      "pipeline_path": "outputs/models/xgboost_experiment_c.joblib",
+      "pipeline_sha256": "84a20b44a5fcb3704c84f98c0cc92283fd503c88a84b8e75d42a0409c2853702",
+      "selected_hyperparameters": {
+        "learning_rate": 0.05,
+        "max_depth": 3,
+        "n_estimators": 250
+      },
+      "estimator_settings": {
+        "objective": "binary:logistic",
+        "booster": "gbtree",
+        "tree_method": "hist",
+        "eval_metric": "logloss",
+        "random_state": 42,
+        "subsample": 0.8,
+        "colsample_bytree": 0.8,
+        "reg_lambda": 1.0,
+        "reg_alpha": 0,
+        "gamma": 0.1,
+        "scale_pos_weight": 1.0,
+        "missing": "NaN",
+        "n_jobs": 1,
+        "learning_rate": 0.05,
+        "max_depth": 3,
+        "n_estimators": 250
+      },
+      "preprocessing": {
+        "numerical_predictors": [
+          "Age",
+          "Academic Pressure",
+          "Work Pressure",
+          "CGPA",
+          "Study Satisfaction",
+          "Job Satisfaction",
+          "Work/Study Hours",
+          "Financial Stress"
+        ],
+        "categorical_predictors": [
+          "Gender",
+          "City",
+          "Profession",
+          "Sleep Duration",
+          "Dietary Habits",
+          "Degree",
+          "Family History of Mental Illness"
+        ],
+        "numerical_missing": "native NaN",
+        "numerical_scaling": "none",
+        "categorical_missing": "Missing",
+        "categorical_encoding": "OneHotEncoder(handle_unknown='ignore')",
+        "encoder_sparse_output": false
+      }
+    },
+    {
+      "model": "XGBoost",
+      "experiment": "D",
+      "feature_order": [
+        "Gender",
+        "Age",
+        "City",
+        "Academic Pressure",
+        "CGPA",
+        "Study Satisfaction",
+        "Sleep Duration",
+        "Dietary Habits",
+        "Degree",
+        "Work/Study Hours",
+        "Financial Stress",
+        "Family History of Mental Illness"
+      ],
+      "purpose": "CV sensitivity analysis",
+      "pipeline_path": "outputs/models/xgboost_experiment_d.joblib",
+      "pipeline_sha256": "b258e342082d5551d04fe87f759d195f16614e49ce5b30f2ecdb1f5beafa7098",
+      "selected_hyperparameters": {
+        "learning_rate": 0.05,
+        "max_depth": 3,
+        "n_estimators": 250
+      },
+      "estimator_settings": {
+        "objective": "binary:logistic",
+        "booster": "gbtree",
+        "tree_method": "hist",
+        "eval_metric": "logloss",
+        "random_state": 42,
+        "subsample": 0.8,
+        "colsample_bytree": 0.8,
+        "reg_lambda": 1.0,
+        "reg_alpha": 0,
+        "gamma": 0.1,
+        "scale_pos_weight": 1.0,
+        "missing": "NaN",
+        "n_jobs": 1,
+        "learning_rate": 0.05,
+        "max_depth": 3,
+        "n_estimators": 250
+      },
+      "preprocessing": {
+        "numerical_predictors": [
+          "Age",
+          "Academic Pressure",
+          "CGPA",
+          "Study Satisfaction",
+          "Work/Study Hours",
+          "Financial Stress"
+        ],
+        "categorical_predictors": [
+          "Gender",
+          "City",
+          "Sleep Duration",
+          "Dietary Habits",
+          "Degree",
+          "Family History of Mental Illness"
+        ],
+        "numerical_missing": "native NaN",
+        "numerical_scaling": "none",
+        "categorical_missing": "Missing",
+        "categorical_encoding": "OneHotEncoder(handle_unknown='ignore')",
+        "encoder_sparse_output": false
+      }
+    }
+  ]
+}
